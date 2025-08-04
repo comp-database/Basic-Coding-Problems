@@ -1,0 +1,9 @@
+{
+    "cmake.configureOnOpen": true,
+    "files.associations": {
+        "*.embeddedhtml": "html",
+        "*.java": "java",
+        "cmath": "cpp",
+        "iostream": "cpp"
+    }
+}
